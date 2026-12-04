@@ -43,9 +43,6 @@ MNIST-Project/
 │   ├── final_paper.tex
 │   └── final_paper.pdf
 │
-├── experiments.py
-├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
@@ -204,54 +201,6 @@ Training and prediction times represent individual experimental runs and may var
 - scikit-learn
 - Visual Studio Code
 - Overleaf (LaTeX)
-
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/notjrt/MNIST-Project.git
-cd MNIST-Project
-```
-
-### 2. Create a virtual environment
-
-```bash
-python3.12 -m venv .venv
-```
-
-Activate the environment.
-
-**macOS/Linux:**
-
-```bash
-source .venv/bin/activate
-```
-
-**Windows:**
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-```bash
-python -m pip install --upgrade pip
-python -m pip install numpy pandas matplotlib scikit-learn ipykernel jupyter
-```
-
-### 4. Run the notebooks
-
-Open the repository in VS Code, install the Python and Jupyter extensions, and select the virtual environment as the notebook kernel.
-
-Run the experiments in the following order:
-
-1. Experiment 1 — kNN Optimisation
-2. Experiment 2 — Data Reduction and PCA
-3. Experiment 3 — Algorithm Comparison
-
-The MNIST dataset is downloaded using `fetch_openml()` and requires an internet connection on the first run. Subsequent runs may use the locally cached dataset.
 
 ## Reproducibility
 
